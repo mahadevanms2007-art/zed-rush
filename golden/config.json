@@ -1,0 +1,23 @@
+{
+  "dataset": "MNIST",
+  "n_in": 784,
+  "n_hid": 64,
+  "n_out": 10,
+  "num_pe": 32,
+  "n_demo": 16,
+  "shift_l1": 12,
+  "shift_l2": 2,
+  "mask_weights_4bit": false,
+  "weight_rows": 1632,
+  "bias_count": 74,
+  "accuracy_10k": {
+    "w8a8": 0.9668,
+    "w8a4": 0.9625,
+    "w4a4": 0.6834,
+    "active_4bit_mode": "W8A4"
+  },
+  "max_abs_accum": {
+    "pre1": 708575,
+    "pre2": 38240
+  }
+}

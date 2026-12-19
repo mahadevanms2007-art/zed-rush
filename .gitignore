@@ -1,0 +1,71 @@
+# Vivado / Vitis build artifacts
+*.jou
+*.log
+*.str
+*.backup.*
+vivado/.Xil/
+vivado/*.cache/
+vivado/*.gen/
+vivado/*.hw/
+vivado/*.ip_user_files/
+vivado/*.runs/
+vivado/*.sim/
+vivado/*.srcs/
+vivado/*.xpr.bak
+vivado/build/
+.Xil/
+*.bit
+*.bin
+*.ltx
+*.xsa
+*.hdf
+*.elf
+*.o
+*.d
+
+# Simulation artifacts
+*.vcd
+*.fst
+*.lxt
+*.lxt2
+*.ghw
+*.vvp
+tb/obj_dir/
+sim_build/
+results.xml
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+.pytest_cache/
+*.egg-info/
+
+# Datasets & large generated assets (keep scripts and small test vectors only)
+datasets/raw/
+datasets/*.zip
+datasets/*.tar*
+datasets/*.gz
+datasets/*.h5
+datasets/*.pt
+datasets/*.pth
+datasets/*.onnx
+
+# OS / Editor
+.DS_Store
+Thumbs.db
+*.swp
+*~
+.vscode/
+.idea/
+
+# Build/synthesis scratch
+abc.history
+ps/ps4_benchmark_host
+ps/ps4_benchmark_arm
+
+# Secrets
+.env
+.env.*
+*.pem
+*.key

@@ -1,0 +1,186 @@
+
+9. Printing statistics.
+
+=== $paramod$22a50cbc517998aab12604a250b9f9151c779c36\demo_perf_iface ===
+
+        +----------Local Count, excluding submodules.
+        | 
+      273 wires
+     1440 wire bits
+       59 public wires
+      607 public wire bits
+       45 ports
+      467 port bits
+      661 cells
+       27   CARRY4
+      318   FDRE
+        3   FDSE
+        4   INV
+        1   LUT1
+       13   LUT2
+       41   LUT3
+       52   LUT4
+       22   LUT5
+      134   LUT6
+       43   MUXF7
+        3   MUXF8
+
+=== $paramod$34dc1777ba72debeca3a517165dccca90d2e7015\bitserial_pe_array ===
+
+        +----------Local Count, excluding submodules.
+        | 
+     1131 wires
+    12969 wire bits
+      233 public wires
+     6023 public wire bits
+        9 ports
+     1159 port bits
+     4322 cells
+      384   CARRY4
+     1536   FDRE
+      258   LUT2
+     1504   LUT3
+      640   LUT6
+
+=== $paramod$4c0c987bd9dd07dfcbea7d93e2b959f364b0d1d9\requant_relu_argmax ===
+
+        +----------Local Count, excluding submodules.
+        | 
+      722 wires
+     3921 wire bits
+       39 public wires
+     1493 public wire bits
+       17 ports
+     1140 port bits
+     1419 cells
+       38   CARRY4
+      315   FDRE
+        1   FDSE
+        9   INV
+       23   LUT1
+       91   LUT2
+       93   LUT3
+       86   LUT4
+      117   LUT5
+      566   LUT6
+       70   MUXF7
+       10   MUXF8
+
+=== $paramod$9f14656e2da52afa115188ddf889dcc6b3f33a84\bitplane_bram_ctrl ===
+
+        +----------Local Count, excluding submodules.
+        | 
+      441 wires
+     9500 wire bits
+       95 public wires
+     1080 public wire bits
+       33 ports
+      366 port bits
+      456 cells
+       19   CARRY4
+      107   FDRE
+        9   FDSE
+       10   INV
+       50   LUT2
+       50   LUT3
+       12   LUT4
+       97   LUT5
+       50   LUT6
+       10   MUXF7
+        4   MUXF8
+       18   RAM32M
+        3   RAM64M
+        1   RAMB18E1
+       16   RAMB36E1
+
+=== bitserial_nn_top ===
+
+        +----------Local Count, excluding submodules.
+        | 
+      143 wires
+     1991 wire bits
+       84 public wires
+     1740 public wire bits
+       30 ports
+      201 port bits
+      256 cells
+        1   BUFG
+       24   FDRE
+       82   IBUF
+        8   LUT2
+        8   LUT3
+        6   LUT4
+        5   LUT5
+        3   LUT6
+      119   OBUF
+        5 submodules
+        1   $paramod$22a50cbc517998aab12604a250b9f9151c779c36\demo_perf_iface
+        1   $paramod$34dc1777ba72debeca3a517165dccca90d2e7015\bitserial_pe_array
+        1   $paramod$4c0c987bd9dd07dfcbea7d93e2b959f364b0d1d9\requant_relu_argmax
+        1   $paramod$9f14656e2da52afa115188ddf889dcc6b3f33a84\bitplane_bram_ctrl
+        1   precision_ctrl
+
+=== precision_ctrl ===
+
+        +----------Local Count, excluding submodules.
+        | 
+       13 wires
+       23 wire bits
+       13 public wires
+       23 public wire bits
+       12 ports
+       21 port bits
+        5 cells
+        3   FDRE
+        1   INV
+        1   LUT3
+
+=== design hierarchy ===
+
+        +----------Count including submodules.
+        | 
+     7119 bitserial_nn_top
+      661 $paramod$22a50cbc517998aab12604a250b9f9151c779c36\demo_perf_iface
+     4322 $paramod$34dc1777ba72debeca3a517165dccca90d2e7015\bitserial_pe_array
+     1419 $paramod$4c0c987bd9dd07dfcbea7d93e2b959f364b0d1d9\requant_relu_argmax
+      456 $paramod$9f14656e2da52afa115188ddf889dcc6b3f33a84\bitplane_bram_ctrl
+        5 precision_ctrl
+
+        +----------Count including submodules.
+        | 
+     2723 wires
+    29844 wire bits
+      523 public wires
+    10966 public wire bits
+      146 ports
+     3354 port bits
+        - memories
+        - memory bits
+        - processes
+     7119 cells
+        1   BUFG
+      468   CARRY4
+     2303   FDRE
+       13   FDSE
+       82   IBUF
+       24   INV
+       24   LUT1
+      420   LUT2
+     1697   LUT3
+      156   LUT4
+      241   LUT5
+     1393   LUT6
+      123   MUXF7
+       17   MUXF8
+      119   OBUF
+       18   RAM32M
+        3   RAM64M
+        1   RAMB18E1
+       16   RAMB36E1
+        5 submodules
+        1   $paramod$22a50cbc517998aab12604a250b9f9151c779c36\demo_perf_iface
+        1   $paramod$34dc1777ba72debeca3a517165dccca90d2e7015\bitserial_pe_array
+        1   $paramod$4c0c987bd9dd07dfcbea7d93e2b959f364b0d1d9\requant_relu_argmax
+        1   $paramod$9f14656e2da52afa115188ddf889dcc6b3f33a84\bitplane_bram_ctrl
+        1   precision_ctrl
+

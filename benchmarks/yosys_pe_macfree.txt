@@ -1,0 +1,23 @@
+
+3. Printing statistics.
+
+=== bitserial_pe_array ===
+
+        +----------Local Count, excluding submodules.
+        | 
+     1138 wires
+    12983 wire bits
+      233 public wires
+     6023 public wire bits
+        9 ports
+     1159 port bits
+     5482 cells
+        1   BUFG
+      384   CARRY4
+     1536   FDRE
+      263   IBUF
+      258   LUT2
+     1504   LUT3
+      640   LUT6
+      896   OBUF
+

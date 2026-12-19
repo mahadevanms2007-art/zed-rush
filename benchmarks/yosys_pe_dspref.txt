@@ -1,0 +1,20 @@
+
+3. Printing statistics.
+
+=== mac_dsp_ref_pe ===
+
+        +----------Local Count, excluding submodules.
+        | 
+      109 wires
+     2971 wire bits
+       72 public wires
+     2325 public wire bits
+        7 ports
+     1164 port bits
+     1198 cells
+        1   BUFG
+       32   DSP48E1
+      268   IBUF
+        1   LUT2
+      896   OBUF
+
